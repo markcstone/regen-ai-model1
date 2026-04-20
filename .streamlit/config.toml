@@ -1,0 +1,17 @@
+# Streamlit configuration for hosted app.
+# Dark theme tuned to match the Regenerative AI teaching-model aesthetic.
+
+[theme]
+base             = "dark"
+primaryColor     = "#ff6b1a"
+backgroundColor  = "#0a0a0a"
+secondaryBackgroundColor = "#111111"
+textColor        = "#eeeeee"
+font             = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless         = true
+enableXsrfProtection = true

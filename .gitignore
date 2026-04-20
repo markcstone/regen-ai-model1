@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Step-script generated images (regenerate by running the scripts)
+step_*.png
+step_a2_sweep.png
+
+# PPTX-to-PDF conversions and slide image exports (regenerate via build_lecture_deck.py)
+regen_ai_lecture_week.pdf
+slide-*.jpg
+
+# IDE noise
+.vscode/
+.idea/
+*.swp
+*.swo
